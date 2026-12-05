@@ -1,0 +1,45 @@
+# Executables
+*.out
+*.exe
+*.app
+
+# Compiled objects
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+
+# Debug files
+*.d
+*.gcda
+*.gcno
+*.gcov
+core
+core.*
+
+# Build directories
+build/
+bin/
+dist/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile.cmake
+compile_commands.json
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Neovim
+.nvim/
+
+# OS generated files
+.DS_Store
+Thumbs.db
